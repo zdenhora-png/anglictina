@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Moje angličtina</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="theme-color" content="#1d4ed8">
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--fg:#172033;--muted:#667085;--acc:#1d4ed8;--ok:#15803d;--bad:#b91c1c}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1320;--card:#1a2033;--fg:#eef1f8;--muted:#9aa4bc;--acc:#3b6ef0;--ok:#4ade80;--bad:#f87171}}
+*{box-sizing:border-box}body{margin:0;font:17px/1.45 system-ui,sans-serif;background:var(--bg);color:var(--fg)}
+main{max-width:520px;margin:auto;padding:max(16px,env(safe-area-inset-top)) 16px 40px}
+h1{font-size:24px}.card{background:var(--card);border-radius:16px;padding:20px;margin:12px 0;text-align:center}
+.big{font-size:26px;font-weight:700}.muted{color:var(--muted);font-size:15px}
+button,input{font:inherit;border-radius:12px;border:0;padding:14px;width:100%;margin-top:10px}
+button{background:var(--acc);color:#fff;cursor:pointer}button.alt{background:var(--card);color:var(--fg);border:1px solid var(--muted)}
+input{background:var(--card);color:var(--fg);border:1px solid var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;min-height:48px}.chips button{width:auto;margin:0;padding:10px 14px}
+.ok{color:var(--ok)}.bad{color:var(--bad)}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
